@@ -1,0 +1,6 @@
+build/
+legacy/LiveDesk1/build/
+Icon/iconart
+Icon/AppIcon.iconset/
+.DS_Store
+LiveDesk.xcodeproj/
